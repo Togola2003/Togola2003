@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title">
+  <title id="title">N'Golo dit Ladji TOGOLA · élève-ingénieur mécatronique</title>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#0891B2" stroke-opacity="0.09" stroke-width="1" />
+    </pattern>
+    <style>
+      .pulse { stroke-dasharray: 10 420; animation: travel 3.2s linear infinite; }
+      .led { animation: blink 1.2s ease-in-out infinite; }
+      @keyframes travel { from { stroke-dashoffset: 430; } to { stroke-dashoffset: 0; } }
+      @keyframes blink { 50% { opacity: 0.35; } }
+      @media (prefers-reduced-motion: reduce) { .pulse, .led { animation: none; } .pulse { stroke-dasharray: none; opacity: 0; } }
+    </style>
+  </defs>
+  <rect width="1280" height="320" fill="#F5F7FA" />
+  <rect width="1280" height="320" fill="url(#grid)" />
+
+  <g fill="none" stroke="#0891B2" stroke-width="1.5">
+    <path d="M20,38 V20 H38" /><path d="M1260,38 V20 H1242" /><path d="M20,282 V300 H38" /><path d="M1260,282 V300 H1242" />
+  </g>
+
+  <g font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" letter-spacing="2.2" fill="#4A5D73">
+    <text x="64" y="92">ÉLÈVE-INGÉNIEUR · EIGSI LA ROCHELLE · PROMO 2027</text>
+  </g>
+  <text x="62" y="152" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="-1" fill="#0B1A2E">N'Golo dit Ladji TOGOLA</text>
+  <text x="64" y="194" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#334A63">Mécatronique · systèmes autonomes et embarqués</text>
+  <text x="64" y="226" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" letter-spacing="2" fill="#0891B2">ROBOTIQUE · PERCEPTION · ÉLECTRONIQUE</text>
+
+  <g font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" letter-spacing="1.5">
+    <circle class="led" cx="70" cy="267" r="5" fill="#15803D" />
+    <text x="84" y="272" fill="#15803D">DISPONIBLE</text>
+    <text x="180" y="272" fill="#4A5D73">· PFE 6 MOIS · JANVIER 2027</text>
+  </g>
+
+  <!-- Piste de circuit : relie le texte au bras -->
+  <g fill="none" stroke="#0891B2" stroke-width="1.4" stroke-linejoin="round">
+    <path id="trace" d="M470,272 H760 L790,242 H900 L930,258 H970" stroke-opacity="0.45" />
+    <path class="pulse" d="M470,272 H760 L790,242 H900 L930,258 H970" stroke-width="2.4" />
+  </g>
+  <g fill="#F5F7FA" stroke="#0891B2" stroke-width="1.4">
+    <circle cx="760" cy="272" r="3.5" /><circle cx="900" cy="242" r="3.5" /><circle cx="970" cy="258" r="3.5" />
+    <rect x="812" y="226" width="44" height="32" rx="3" stroke-opacity="0.8" />
+  </g>
+  <text x="834" y="246" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#4A5D73">U1</text>
+
+  <!-- Bras robotique 3 axes -->
+  <g fill="none" stroke="#0891B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M976,270 L988,228 H1032 L1044,270 Z" />
+    <line x1="940" y1="270" x2="1080" y2="270" stroke-opacity="0.5" />
+    <line x1="1010" y1="222" x2="930" y2="140" />
+    <line x1="930" y1="140" x2="1062" y2="92" />
+    <path d="M1062,92 l26,-10 m-26,10 l22,16 M1088,82 l12,6 M1084,108 l13,-3" />
+    <path d="M1040,222 A30,30 0 0 0 1031,201" stroke-opacity="0.6" stroke-width="1.2" stroke-dasharray="3 3" />
+  </g>
+  <g fill="#F5F7FA" stroke="#0891B2" stroke-width="2">
+    <circle cx="1010" cy="222" r="7" /><circle cx="930" cy="140" r="7" /><circle cx="1062" cy="92" r="6" />
+  </g>
+  <g font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#4A5D73">
+    <text x="1050" y="214">θ1 +127°</text>
+    <text x="838" y="144">θ2 +012°</text>
+    <text x="1108" y="96">θ3 +047°</text>
+    <text x="1232" y="56" text-anchor="end" fill="#0891B2" letter-spacing="1.5">MGI · RRR · 3 DDL</text>
+  </g>
+</svg>
